@@ -31,6 +31,10 @@ services:
 
   back-dev-app:
     container_name: coias-back-dev-container
+    environment:
+      MPC_TEST_AC2: ${MPC_TEST_AC2:-coias@jsga.sakura.ne.jp}
+      COIAS_ADES_SUBMISSION_MODE: ${COIAS_ADES_SUBMISSION_MODE:-disabled}
+      MPC_TEST_MAX_SUBMISSIONS: ${MPC_TEST_MAX_SUBMISSIONS:-1}
     build:
       context: ./web-coias-back-app
       dockerfile: ./Dockerfile.dev

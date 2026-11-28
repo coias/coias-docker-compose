@@ -8,3 +8,6 @@ imagehost
 
 sql/
 mysql_data/
+
+# Machine-specific development settings (including notification recipients).
+.env
